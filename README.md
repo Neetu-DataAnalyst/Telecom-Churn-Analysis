@@ -1,5 +1,5 @@
 📊 Telecom Customer Churn Analysis
-Project Overview
+📌 Project Overview
 This project performs an Exploratory Data Analysis (EDA) on a Telecom dataset to identify the key factors contributing to customer churn. The goal is to provide actionable insights to improve customer retention.
 
 🔍 Key Insights
